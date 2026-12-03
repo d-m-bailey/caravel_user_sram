@@ -1,0 +1,653 @@
+
+Cell sky130_fd_sc_hd__decap_3 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__decap_3 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__decap_3 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__decap_3 (0) disconnected node: VPWR
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__decap_3        |Circuit 2: sky130_fd_sc_hd__decap_3        
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__decap_3 and sky130_fd_sc_hd__decap_3 are equivalent.
+
+Cell sky130_ef_sc_hd__decap_40_12 (0) disconnected node: VPWR
+Cell sky130_ef_sc_hd__decap_40_12 (0) disconnected node: VGND
+Cell sky130_ef_sc_hd__decap_40_12 (0) disconnected node: VPB
+Cell sky130_ef_sc_hd__decap_40_12 (0) disconnected node: VNB
+
+Subcircuit pins:
+Circuit 1: sky130_ef_sc_hd__decap_40_12    |Circuit 2: sky130_ef_sc_hd__decap_40_12    
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_ef_sc_hd__decap_40_12 and sky130_ef_sc_hd__decap_40_12 are equivalent.
+
+Cell sky130_fd_sc_hd__fill_4 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__fill_4 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__fill_4 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__fill_4 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__fill_4 (1) disconnected node: VGND
+Cell sky130_fd_sc_hd__fill_4 (1) disconnected node: VNB
+Cell sky130_fd_sc_hd__fill_4 (1) disconnected node: VPB
+Cell sky130_fd_sc_hd__fill_4 (1) disconnected node: VPWR
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__fill_4         |Circuit 2: sky130_fd_sc_hd__fill_4         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__fill_4 and sky130_fd_sc_hd__fill_4 are equivalent.
+
+Cell sky130_fd_sc_hd__tapvpwrvgnd_1 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__tapvpwrvgnd_1 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__tapvpwrvgnd_1 (1) disconnected node: VGND
+Cell sky130_fd_sc_hd__tapvpwrvgnd_1 (1) disconnected node: VPWR
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__tapvpwrvgnd_1  |Circuit 2: sky130_fd_sc_hd__tapvpwrvgnd_1  
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__tapvpwrvgnd_1 and sky130_fd_sc_hd__tapvpwrvgnd_1 are equivalent.
+
+Cell sky130_fd_sc_hd__diode_2 (0) disconnected node: DIODE
+Cell sky130_fd_sc_hd__diode_2 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__diode_2 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__diode_2 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__diode_2 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__diode_2 (1) disconnected node: VGND
+Cell sky130_fd_sc_hd__diode_2 (1) disconnected node: VPB
+Cell sky130_fd_sc_hd__diode_2 (1) disconnected node: VPWR
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__diode_2        |Circuit 2: sky130_fd_sc_hd__diode_2        
+-------------------------------------------|-------------------------------------------
+DIODE                                      |DIODE                                      
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__diode_2 and sky130_fd_sc_hd__diode_2 are equivalent.
+
+Cell sky130_fd_sc_hd__fill_2 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__fill_2 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__fill_2 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__fill_2 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__fill_2 (1) disconnected node: VGND
+Cell sky130_fd_sc_hd__fill_2 (1) disconnected node: VNB
+Cell sky130_fd_sc_hd__fill_2 (1) disconnected node: VPB
+Cell sky130_fd_sc_hd__fill_2 (1) disconnected node: VPWR
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__fill_2         |Circuit 2: sky130_fd_sc_hd__fill_2         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__fill_2 and sky130_fd_sc_hd__fill_2 are equivalent.
+
+Cell sky130_fd_sc_hd__conb_1 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__conb_1 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__conb_1 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__conb_1 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__conb_1 (0) disconnected node: HI
+Cell sky130_fd_sc_hd__conb_1 (0) disconnected node: LO
+Cell sky130_fd_sc_hd__conb_1 (1) disconnected node: VNB
+Cell sky130_fd_sc_hd__conb_1 (1) disconnected node: VPB
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__conb_1         |Circuit 2: sky130_fd_sc_hd__conb_1         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+HI                                         |HI                                         
+LO                                         |LO                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__conb_1 and sky130_fd_sc_hd__conb_1 are equivalent.
+
+Cell sky130_fd_sc_hd__fill_1 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__fill_1 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__fill_1 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__fill_1 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__fill_1 (1) disconnected node: VGND
+Cell sky130_fd_sc_hd__fill_1 (1) disconnected node: VNB
+Cell sky130_fd_sc_hd__fill_1 (1) disconnected node: VPB
+Cell sky130_fd_sc_hd__fill_1 (1) disconnected node: VPWR
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__fill_1         |Circuit 2: sky130_fd_sc_hd__fill_1         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__fill_1 and sky130_fd_sc_hd__fill_1 are equivalent.
+
+Cell sky130_fd_sc_hd__dlygate4sd3_1 (0) disconnected node: A
+Cell sky130_fd_sc_hd__dlygate4sd3_1 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__dlygate4sd3_1 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__dlygate4sd3_1 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__dlygate4sd3_1 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__dlygate4sd3_1 (0) disconnected node: X
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__dlygate4sd3_1  |Circuit 2: sky130_fd_sc_hd__dlygate4sd3_1  
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+X                                          |X                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__dlygate4sd3_1 and sky130_fd_sc_hd__dlygate4sd3_1 are equivalent.
+
+Cell sky130_fd_sc_hd__fill_8 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__fill_8 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__fill_8 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__fill_8 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__fill_8 (1) disconnected node: VGND
+Cell sky130_fd_sc_hd__fill_8 (1) disconnected node: VNB
+Cell sky130_fd_sc_hd__fill_8 (1) disconnected node: VPB
+Cell sky130_fd_sc_hd__fill_8 (1) disconnected node: VPWR
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__fill_8         |Circuit 2: sky130_fd_sc_hd__fill_8         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__fill_8 and sky130_fd_sc_hd__fill_8 are equivalent.
+
+Cell sky130_fd_sc_hd__buf_12 (0) disconnected node: A
+Cell sky130_fd_sc_hd__buf_12 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__buf_12 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__buf_12 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__buf_12 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__buf_12 (0) disconnected node: X
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__buf_12         |Circuit 2: sky130_fd_sc_hd__buf_12         
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+X                                          |X                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__buf_12 and sky130_fd_sc_hd__buf_12 are equivalent.
+
+Cell sky130_fd_sc_hd__buf_2 (0) disconnected node: A
+Cell sky130_fd_sc_hd__buf_2 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__buf_2 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__buf_2 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__buf_2 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__buf_2 (0) disconnected node: X
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__buf_2          |Circuit 2: sky130_fd_sc_hd__buf_2          
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+X                                          |X                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__buf_2 and sky130_fd_sc_hd__buf_2 are equivalent.
+
+Cell sky130_fd_sc_hd__clkbuf_2 (0) disconnected node: A
+Cell sky130_fd_sc_hd__clkbuf_2 (0) disconnected node: VGND
+Cell sky130_fd_sc_hd__clkbuf_2 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__clkbuf_2 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__clkbuf_2 (0) disconnected node: VPWR
+Cell sky130_fd_sc_hd__clkbuf_2 (0) disconnected node: X
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkbuf_2       |Circuit 2: sky130_fd_sc_hd__clkbuf_2       
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+X                                          |X                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkbuf_2 and sky130_fd_sc_hd__clkbuf_2 are equivalent.
+
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[16]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[16]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[17]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[17]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[18]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[18]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[19]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[19]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[20]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[20]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[21]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[21]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[22]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[22]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[23]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[23]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[24]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[24]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[25]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[25]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[26]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[26]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[27]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[27]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[28]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[28]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[29]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[29]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[30]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[30]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[31]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[31]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[0]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[1]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[2]
+Cell CF_SRAM_1024x32 (0) disconnected node: WLBI
+Cell CF_SRAM_1024x32 (0) disconnected node: WLOFF
+Cell CF_SRAM_1024x32 (0) disconnected node: CLKin
+Cell CF_SRAM_1024x32 (0) disconnected node: EN
+Cell CF_SRAM_1024x32 (0) disconnected node: R_WB
+Cell CF_SRAM_1024x32 (0) disconnected node: SM
+Cell CF_SRAM_1024x32 (0) disconnected node: TM
+Cell CF_SRAM_1024x32 (0) disconnected node: ScanInDR
+Cell CF_SRAM_1024x32 (0) disconnected node: ScanOutCC
+Cell CF_SRAM_1024x32 (0) disconnected node: ScanInDL
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[9]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[9]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[10]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[10]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[11]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[11]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[12]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[12]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[13]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[13]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[14]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[14]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[15]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[15]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[8]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[3]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[4]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[5]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[6]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[7]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[8]
+Cell CF_SRAM_1024x32 (0) disconnected node: AD[9]
+Cell CF_SRAM_1024x32 (0) disconnected node: ScanInCC
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[0]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[0]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[1]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[1]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[2]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[2]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[3]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[3]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[4]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[4]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[5]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[5]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[6]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[6]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[7]
+Cell CF_SRAM_1024x32 (0) disconnected node: BEN[7]
+Cell CF_SRAM_1024x32 (0) disconnected node: DO[8]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[3]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[12]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[0]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[4]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[14]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[11]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[5]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[1]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[9]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[6]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[15]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[2]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[7]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[13]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[10]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[8]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[23]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[27]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[19]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[21]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[28]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[24]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[18]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[29]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[16]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[25]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[30]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[22]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[20]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[26]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[17]
+Cell CF_SRAM_1024x32 (0) disconnected node: DI[31]
+Cell CF_SRAM_1024x32 (0) disconnected node: vnb
+Cell CF_SRAM_1024x32 (0) disconnected node: vpwrm
+Cell CF_SRAM_1024x32 (0) disconnected node: vpwra
+Cell CF_SRAM_1024x32 (0) disconnected node: vpwrp
+Cell CF_SRAM_1024x32 (0) disconnected node: vgnd
+Cell CF_SRAM_1024x32 (0) disconnected node: vpb
+Cell CF_SRAM_1024x32 (0) disconnected node: vpwrpc
+Cell CF_SRAM_1024x32 (0) disconnected node: vpwrac
+
+Subcircuit pins:
+Circuit 1: CF_SRAM_1024x32                 |Circuit 2: CF_SRAM_1024x32                 
+-------------------------------------------|-------------------------------------------
+DO[16]                                     |DO[16]                                     
+BEN[16]                                    |BEN[16]                                    
+DO[17]                                     |DO[17]                                     
+BEN[17]                                    |BEN[17]                                    
+DO[18]                                     |DO[18]                                     
+BEN[18]                                    |BEN[18]                                    
+DO[19]                                     |DO[19]                                     
+BEN[19]                                    |BEN[19]                                    
+DO[20]                                     |DO[20]                                     
+BEN[20]                                    |BEN[20]                                    
+DO[21]                                     |DO[21]                                     
+BEN[21]                                    |BEN[21]                                    
+DO[22]                                     |DO[22]                                     
+BEN[22]                                    |BEN[22]                                    
+DO[23]                                     |DO[23]                                     
+BEN[23]                                    |BEN[23]                                    
+DO[24]                                     |DO[24]                                     
+BEN[24]                                    |BEN[24]                                    
+DO[25]                                     |DO[25]                                     
+BEN[25]                                    |BEN[25]                                    
+DO[26]                                     |DO[26]                                     
+BEN[26]                                    |BEN[26]                                    
+DO[27]                                     |DO[27]                                     
+BEN[27]                                    |BEN[27]                                    
+DO[28]                                     |DO[28]                                     
+BEN[28]                                    |BEN[28]                                    
+DO[29]                                     |DO[29]                                     
+BEN[29]                                    |BEN[29]                                    
+DO[30]                                     |DO[30]                                     
+BEN[30]                                    |BEN[30]                                    
+DO[31]                                     |DO[31]                                     
+BEN[31]                                    |BEN[31]                                    
+AD[0]                                      |AD[0]                                      
+AD[1]                                      |AD[1]                                      
+AD[2]                                      |AD[2]                                      
+WLBI                                       |WLBI                                       
+WLOFF                                      |WLOFF                                      
+CLKin                                      |CLKin                                      
+EN                                         |EN                                         
+R_WB                                       |R_WB                                       
+SM                                         |SM                                         
+TM                                         |TM                                         
+ScanInDR                                   |ScanInDR                                   
+ScanOutCC                                  |ScanOutCC                                  
+ScanInDL                                   |ScanInDL                                   
+DO[9]                                      |DO[9]                                      
+BEN[9]                                     |BEN[9]                                     
+DO[10]                                     |DO[10]                                     
+BEN[10]                                    |BEN[10]                                    
+DO[11]                                     |DO[11]                                     
+BEN[11]                                    |BEN[11]                                    
+DO[12]                                     |DO[12]                                     
+BEN[12]                                    |BEN[12]                                    
+DO[13]                                     |DO[13]                                     
+BEN[13]                                    |BEN[13]                                    
+DO[14]                                     |DO[14]                                     
+BEN[14]                                    |BEN[14]                                    
+DO[15]                                     |DO[15]                                     
+BEN[15]                                    |BEN[15]                                    
+BEN[8]                                     |BEN[8]                                     
+AD[3]                                      |AD[3]                                      
+AD[4]                                      |AD[4]                                      
+AD[5]                                      |AD[5]                                      
+AD[6]                                      |AD[6]                                      
+AD[7]                                      |AD[7]                                      
+AD[8]                                      |AD[8]                                      
+AD[9]                                      |AD[9]                                      
+ScanInCC                                   |ScanInCC                                   
+DO[0]                                      |DO[0]                                      
+BEN[0]                                     |BEN[0]                                     
+DO[1]                                      |DO[1]                                      
+BEN[1]                                     |BEN[1]                                     
+DO[2]                                      |DO[2]                                      
+BEN[2]                                     |BEN[2]                                     
+DO[3]                                      |DO[3]                                      
+BEN[3]                                     |BEN[3]                                     
+DO[4]                                      |DO[4]                                      
+BEN[4]                                     |BEN[4]                                     
+DO[5]                                      |DO[5]                                      
+BEN[5]                                     |BEN[5]                                     
+DO[6]                                      |DO[6]                                      
+BEN[6]                                     |BEN[6]                                     
+DO[7]                                      |DO[7]                                      
+BEN[7]                                     |BEN[7]                                     
+DO[8]                                      |DO[8]                                      
+DI[3]                                      |DI[3]                                      
+DI[12]                                     |DI[12]                                     
+DI[0]                                      |DI[0]                                      
+DI[4]                                      |DI[4]                                      
+DI[14]                                     |DI[14]                                     
+DI[11]                                     |DI[11]                                     
+DI[5]                                      |DI[5]                                      
+DI[1]                                      |DI[1]                                      
+DI[9]                                      |DI[9]                                      
+DI[6]                                      |DI[6]                                      
+DI[15]                                     |DI[15]                                     
+DI[2]                                      |DI[2]                                      
+DI[7]                                      |DI[7]                                      
+DI[13]                                     |DI[13]                                     
+DI[10]                                     |DI[10]                                     
+DI[8]                                      |DI[8]                                      
+DI[23]                                     |DI[23]                                     
+DI[27]                                     |DI[27]                                     
+DI[19]                                     |DI[19]                                     
+DI[21]                                     |DI[21]                                     
+DI[28]                                     |DI[28]                                     
+DI[24]                                     |DI[24]                                     
+DI[18]                                     |DI[18]                                     
+DI[29]                                     |DI[29]                                     
+DI[16]                                     |DI[16]                                     
+DI[25]                                     |DI[25]                                     
+DI[30]                                     |DI[30]                                     
+DI[22]                                     |DI[22]                                     
+DI[20]                                     |DI[20]                                     
+DI[26]                                     |DI[26]                                     
+DI[17]                                     |DI[17]                                     
+DI[31]                                     |DI[31]                                     
+vnb                                        |vnb                                        
+vpwrm                                      |vpwrm                                      
+vpwra                                      |vpwra                                      
+vpwrp                                      |vpwrp                                      
+vgnd                                       |vgnd                                       
+vpb                                        |vpb                                        
+vpwrpc                                     |vpwrpc                                     
+vpwrac                                     |vpwrac                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes CF_SRAM_1024x32 and CF_SRAM_1024x32 are equivalent.
+
+Class CF_SRAM_1024x32_wrapper (0):  Merged 3096 parallel devices.
+Class CF_SRAM_1024x32_wrapper (1):  Merged 3096 parallel devices.
+Subcircuit summary:
+Circuit 1: CF_SRAM_1024x32_wrapper         |Circuit 2: CF_SRAM_1024x32_wrapper         
+-------------------------------------------|-------------------------------------------
+sky130_fd_sc_hd__decap_3 (312->1)          |sky130_fd_sc_hd__decap_3 (312->1)          
+sky130_ef_sc_hd__decap_40_12 (1352->1)     |sky130_ef_sc_hd__decap_40_12 (1352->1)     
+sky130_fd_sc_hd__fill_4 (323->1)           |sky130_fd_sc_hd__fill_4 (323->1)           
+sky130_fd_sc_hd__tapvpwrvgnd_1 (376->1)    |sky130_fd_sc_hd__tapvpwrvgnd_1 (376->1)    
+sky130_fd_sc_hd__diode_2 (77)              |sky130_fd_sc_hd__diode_2 (77)              
+sky130_fd_sc_hd__fill_2 (304->1)           |sky130_fd_sc_hd__fill_2 (304->1)           
+sky130_fd_sc_hd__conb_1 (9)                |sky130_fd_sc_hd__conb_1 (9)                
+sky130_fd_sc_hd__fill_1 (371->1)           |sky130_fd_sc_hd__fill_1 (371->1)           
+sky130_fd_sc_hd__dlygate4sd3_1 (148)       |sky130_fd_sc_hd__dlygate4sd3_1 (148)       
+sky130_fd_sc_hd__fill_8 (65->1)            |sky130_fd_sc_hd__fill_8 (65->1)            
+sky130_fd_sc_hd__buf_12 (33)               |sky130_fd_sc_hd__buf_12 (33)               
+sky130_fd_sc_hd__buf_2 (39)                |sky130_fd_sc_hd__buf_2 (39)                
+sky130_fd_sc_hd__clkbuf_2 (37)             |sky130_fd_sc_hd__clkbuf_2 (37)             
+CF_SRAM_1024x32 (1)                        |CF_SRAM_1024x32 (1)                        
+Number of devices: 351                     |Number of devices: 351                     
+Number of nets: 387                        |Number of nets: 387                        
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: CF_SRAM_1024x32_wrapper         |Circuit 2: CF_SRAM_1024x32_wrapper         
+-------------------------------------------|-------------------------------------------
+sram_do[17]                                |sram_do[17]                                
+sram_do[27]                                |sram_do[27]                                
+sram_do[16]                                |sram_do[16]                                
+sram_do[26]                                |sram_do[26]                                
+sram_do[15]                                |sram_do[15]                                
+sram_do[25]                                |sram_do[25]                                
+sram_do[14]                                |sram_do[14]                                
+sram_do[24]                                |sram_do[24]                                
+sram_do[13]                                |sram_do[13]                                
+sram_do[23]                                |sram_do[23]                                
+sram_do[12]                                |sram_do[12]                                
+sram_do[22]                                |sram_do[22]                                
+sram_scan_out_cc                           |sram_scan_out_cc                           
+sram_do[21]                                |sram_do[21]                                
+sram_do[9]                                 |sram_do[9]                                 
+sram_do[8]                                 |sram_do[8]                                 
+sram_do[7]                                 |sram_do[7]                                 
+sram_do[6]                                 |sram_do[6]                                 
+sram_do[5]                                 |sram_do[5]                                 
+sram_do[4]                                 |sram_do[4]                                 
+sram_do[3]                                 |sram_do[3]                                 
+sram_do[31]                                |sram_do[31]                                
+sram_do[30]                                |sram_do[30]                                
+sram_do[11]                                |sram_do[11]                                
+sram_do[10]                                |sram_do[10]                                
+sram_do[20]                                |sram_do[20]                                
+sram_do[2]                                 |sram_do[2]                                 
+sram_do[1]                                 |sram_do[1]                                 
+sram_do[0]                                 |sram_do[0]                                 
+sram_do[19]                                |sram_do[19]                                
+sram_do[29]                                |sram_do[29]                                
+sram_do[18]                                |sram_do[18]                                
+sram_do[28]                                |sram_do[28]                                
+sram_clk_in                                |sram_clk_in                                
+sram_en                                    |sram_en                                    
+sram_r_wb                                  |sram_r_wb                                  
+sram_di[2]                                 |sram_di[2]                                 
+sram_ben[5]                                |sram_ben[5]                                
+sram_ben[7]                                |sram_ben[7]                                
+sram_ben[1]                                |sram_ben[1]                                
+sram_ben[12]                               |sram_ben[12]                               
+sram_ben[4]                                |sram_ben[4]                                
+sram_ben[0]                                |sram_ben[0]                                
+sram_ben[2]                                |sram_ben[2]                                
+sram_di[5]                                 |sram_di[5]                                 
+sram_ben[9]                                |sram_ben[9]                                
+sram_di[19]                                |sram_di[19]                                
+sram_ben[11]                               |sram_ben[11]                               
+sram_ben[6]                                |sram_ben[6]                                
+sram_ben[10]                               |sram_ben[10]                               
+sram_di[10]                                |sram_di[10]                                
+sram_di[17]                                |sram_di[17]                                
+sram_di[7]                                 |sram_di[7]                                 
+sram_di[4]                                 |sram_di[4]                                 
+sram_di[1]                                 |sram_di[1]                                 
+sram_ben[3]                                |sram_ben[3]                                
+sram_di[9]                                 |sram_di[9]                                 
+sram_ben[17]                               |sram_ben[17]                               
+sram_di[16]                                |sram_di[16]                                
+sram_ben[16]                               |sram_ben[16]                               
+sram_di[15]                                |sram_di[15]                                
+sram_di[11]                                |sram_di[11]                                
+sram_di[14]                                |sram_di[14]                                
+sram_di[8]                                 |sram_di[8]                                 
+sram_di[3]                                 |sram_di[3]                                 
+sram_di[13]                                |sram_di[13]                                
+sram_di[6]                                 |sram_di[6]                                 
+sram_ben[13]                               |sram_ben[13]                               
+sram_di[18]                                |sram_di[18]                                
+sram_ben[8]                                |sram_ben[8]                                
+sram_di[12]                                |sram_di[12]                                
+sram_di[0]                                 |sram_di[0]                                 
+sram_ben[21]                               |sram_ben[21]                               
+sram_ad[3]                                 |sram_ad[3]                                 
+sram_di[23]                                |sram_di[23]                                
+sram_di[24]                                |sram_di[24]                                
+sram_di[22]                                |sram_di[22]                                
+sram_ad[9]                                 |sram_ad[9]                                 
+sram_ben[27]                               |sram_ben[27]                               
+sram_ad[0]                                 |sram_ad[0]                                 
+sram_ben[29]                               |sram_ben[29]                               
+sram_ad[5]                                 |sram_ad[5]                                 
+sram_ben[26]                               |sram_ben[26]                               
+sram_di[28]                                |sram_di[28]                                
+sram_ben[25]                               |sram_ben[25]                               
+sram_ben[31]                               |sram_ben[31]                               
+sram_di[31]                                |sram_di[31]                                
+sram_ben[24]                               |sram_ben[24]                               
+sram_di[25]                                |sram_di[25]                                
+sram_di[30]                                |sram_di[30]                                
+sram_ad[6]                                 |sram_ad[6]                                 
+sram_ben[30]                               |sram_ben[30]                               
+sram_ad[1]                                 |sram_ad[1]                                 
+sram_ben[19]                               |sram_ben[19]                               
+sram_di[27]                                |sram_di[27]                                
+sram_ben[15]                               |sram_ben[15]                               
+sram_ben[28]                               |sram_ben[28]                               
+sram_ad[2]                                 |sram_ad[2]                                 
+sram_ben[23]                               |sram_ben[23]                               
+sram_ad[7]                                 |sram_ad[7]                                 
+sram_di[20]                                |sram_di[20]                                
+sram_ben[14]                               |sram_ben[14]                               
+sram_ad[4]                                 |sram_ad[4]                                 
+sram_di[26]                                |sram_di[26]                                
+sram_ad[8]                                 |sram_ad[8]                                 
+sram_ben[22]                               |sram_ben[22]                               
+sram_di[29]                                |sram_di[29]                                
+sram_ben[20]                               |sram_ben[20]                               
+sram_ben[18]                               |sram_ben[18]                               
+sram_di[21]                                |sram_di[21]                                
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes CF_SRAM_1024x32_wrapper and CF_SRAM_1024x32_wrapper are equivalent.
+
+Final result: Circuits match uniquely.
+.

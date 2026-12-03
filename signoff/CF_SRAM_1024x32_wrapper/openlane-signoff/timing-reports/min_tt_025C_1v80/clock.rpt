@@ -1,0 +1,42 @@
+Clock: clk
+Sources: sram_clk_in 
+Generated: no
+Virtual: yes
+Propagated: no
+Period: 25.000000
+
+===========================================================================
+report_clock_properties
+============================================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                  25.000000    0.000000 12.500000
+
+===========================================================================
+report_clock_latency
+============================================================================
+Clock clk
+rise -> rise
+    min     max
+4.650000 5.570000 source latency
+4.655447         network latency i_sram/CLKin
+        5.576021 network latency i_sram/CLKin
+---------------
+9.305448 11.146021 latency
+        1.840574 skew
+
+fall -> fall
+    min     max
+4.650000 5.570000 source latency
+4.655446         network latency i_sram/CLKin
+        5.576020 network latency i_sram/CLKin
+---------------
+9.305446 11.146020 latency
+        1.840574 skew
+
+
+
+===========================================================================
+report_clock_min_period
+============================================================================
+clk period_min = 0.00 fmax = inf

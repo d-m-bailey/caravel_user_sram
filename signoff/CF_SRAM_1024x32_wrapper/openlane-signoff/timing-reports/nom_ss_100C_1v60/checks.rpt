@@ -1,0 +1,94 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+Startpoint: sram_di[31] (input port clocked by clk)
+Endpoint: i_sram (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  5.570000    5.570000   clock network delay (propagated)
+                                  4.610000   10.180000 v input external delay
+     2    0.003937    0.840000    0.000000   10.180000 v sram_di[31] (in)
+                                                         sram_di[31] (net)
+                      0.840067    0.000036   10.180036 v hold39/A (sky130_fd_sc_hd__dlygate4sd3_1)
+     1    0.001723    0.097296    1.530919   11.710955 v hold39/X (sky130_fd_sc_hd__dlygate4sd3_1)
+                                                         net157 (net)
+                      0.097296    0.000035   11.710989 v input67/A (sky130_fd_sc_hd__buf_2)
+     1    0.007319    0.061920    0.273751   11.984739 v input67/X (sky130_fd_sc_hd__buf_2)
+                                                         net67 (net)
+                      0.061922    0.000357   11.985097 v hold40/A (sky130_fd_sc_hd__dlygate4sd3_1)
+     1    0.027512    0.318854    1.426762   13.411859 v hold40/X (sky130_fd_sc_hd__dlygate4sd3_1)
+                                                         net158 (net)
+                      0.318858    0.001714   13.413573 v i_sram/DI[31] (CF_SRAM_1024x32)
+                                             13.413573   data arrival time
+
+                                 25.000000   25.000000   clock clk (rise edge)
+                                  4.650000   29.650000   clock source latency
+     2    0.132539    0.610000    0.000000   29.650000 ^ sram_clk_in (in)
+                                                         sram_clk_in (net)
+                      0.624619    0.006944   29.656942 ^ i_sram/CLKin (CF_SRAM_1024x32)
+                                 -0.100000   29.556942   clock uncertainty
+                                  0.000000   29.556942   clock reconvergence pessimism
+                                 -0.642279   28.914663   library setup time
+                                             28.914663   data required time
+---------------------------------------------------------------------------------------------
+                                             28.914663   data required time
+                                            -13.413573   data arrival time
+---------------------------------------------------------------------------------------------
+                                             15.501091   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 9 unannotated drivers.
+ i_sram_110/HI
+ i_sram_111/HI
+ i_sram_112/HI
+ i_sram_113/HI
+ i_sram_114/HI
+ i_sram_115/HI
+ i_sram_116/HI
+ i_sram_117/LO
+ i_sram_118/LO
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 6 unconstrained endpoints.
+  sram_scan_out_cc
+  i_sram/SM
+  i_sram/ScanInCC
+  i_sram/ScanInDL
+  i_sram/ScanInDR
+  i_sram/TM

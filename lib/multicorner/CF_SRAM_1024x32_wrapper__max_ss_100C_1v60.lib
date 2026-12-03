@@ -1,0 +1,2707 @@
+library (CF_SRAM_1024x32_wrapper) {
+  comment                        : "";
+  delay_model                    : table_lookup;
+  simulation                     : false;
+  capacitive_load_unit (1,pF);
+  leakage_power_unit             : 1pW;
+  current_unit                   : "1A";
+  pulling_resistance_unit        : "1kohm";
+  time_unit                      : "1ns";
+  voltage_unit                   : "1v";
+  library_features(report_delay_calculation);
+
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 20;
+  slew_lower_threshold_pct_fall : 20;
+  slew_upper_threshold_pct_rise : 80;
+  slew_upper_threshold_pct_fall : 80;
+  slew_derate_from_library : 1.0;
+
+
+  nom_process                    : 1.0;
+  nom_temperature                : 100.0;
+  nom_voltage                    : 1.60;
+
+  lu_table_template(template_1) {
+    variable_1 : total_output_net_capacitance;
+    index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+  }
+  type ("sram_ad") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 10;
+    bit_from : 9;
+    bit_to : 0;
+  }
+  type ("sram_ben") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 32;
+    bit_from : 31;
+    bit_to : 0;
+  }
+  type ("sram_di") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 32;
+    bit_from : 31;
+    bit_to : 0;
+  }
+  type ("sram_do") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 32;
+    bit_from : 31;
+    bit_to : 0;
+  }
+
+  cell ("CF_SRAM_1024x32_wrapper") {
+    area : 121566.867 
+    is_macro_cell : true;
+    pin("sram_clk_in") {
+      direction : input;
+      clock : true;
+      capacitance : 0.1334;
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : min_clock_tree_path;
+	cell_rise(scalar) {
+          values("0.00977");
+	}
+	cell_fall(scalar) {
+          values("0.00977");
+	}
+      }
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : max_clock_tree_path;
+	cell_rise(scalar) {
+          values("0.00977");
+	}
+	cell_fall(scalar) {
+          values("0.00977");
+	}
+      }
+    }
+    pin("sram_en") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("0.11464");
+	}
+	fall_constraint(scalar) {
+          values("0.12714");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("1.60339");
+	}
+	fall_constraint(scalar) {
+          values("1.56051");
+	}
+      }
+    }
+    pin("sram_r_wb") {
+      direction : input;
+      capacitance : 0.0044;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("0.00991");
+	}
+	fall_constraint(scalar) {
+          values("-0.00233");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("0.82904");
+	}
+	fall_constraint(scalar) {
+          values("0.75125");
+	}
+      }
+    }
+    pin("sram_scan_out_cc") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    bus("sram_ad") {
+      bus_type : sram_ad;
+      direction : input;
+      capacitance : 0.0000;
+    pin("sram_ad[9]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.21525");
+	}
+	fall_constraint(scalar) {
+          values("-2.38902");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.29441");
+	}
+	fall_constraint(scalar) {
+          values("3.55284");
+	}
+      }
+    }
+    pin("sram_ad[8]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.20919");
+	}
+	fall_constraint(scalar) {
+          values("-2.38479");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.28796");
+	}
+	fall_constraint(scalar) {
+          values("3.54774");
+	}
+      }
+    }
+    pin("sram_ad[7]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.21669");
+	}
+	fall_constraint(scalar) {
+          values("-2.39012");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.29604");
+	}
+	fall_constraint(scalar) {
+          values("3.55438");
+	}
+      }
+    }
+    pin("sram_ad[6]") {
+      direction : input;
+      capacitance : 0.0043;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.22302");
+	}
+	fall_constraint(scalar) {
+          values("-2.39473");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.30283");
+	}
+	fall_constraint(scalar) {
+          values("3.56001");
+	}
+      }
+    }
+    pin("sram_ad[5]") {
+      direction : input;
+      capacitance : 0.0043;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.20763");
+	}
+	fall_constraint(scalar) {
+          values("-2.38383");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.28657");
+	}
+	fall_constraint(scalar) {
+          values("3.54719");
+	}
+      }
+    }
+    pin("sram_ad[4]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.20817");
+	}
+	fall_constraint(scalar) {
+          values("-2.38400");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.28680");
+	}
+	fall_constraint(scalar) {
+          values("3.54664");
+	}
+      }
+    }
+    pin("sram_ad[3]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.21773");
+	}
+	fall_constraint(scalar) {
+          values("-2.39123");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.29726");
+	}
+	fall_constraint(scalar) {
+          values("3.55587");
+	}
+      }
+    }
+    pin("sram_ad[2]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.22179");
+	}
+	fall_constraint(scalar) {
+          values("-2.39396");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.30179");
+	}
+	fall_constraint(scalar) {
+          values("3.55963");
+	}
+      }
+    }
+    pin("sram_ad[1]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.21348");
+	}
+	fall_constraint(scalar) {
+          values("-2.38790");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.29262");
+	}
+	fall_constraint(scalar) {
+          values("3.55167");
+	}
+      }
+    }
+    pin("sram_ad[0]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.21797");
+	}
+	fall_constraint(scalar) {
+          values("-2.39227");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.29669");
+	}
+	fall_constraint(scalar) {
+          values("3.55509");
+	}
+      }
+    }
+    }
+    bus("sram_ben") {
+      bus_type : sram_ben;
+      direction : input;
+      capacitance : 0.0000;
+    pin("sram_ben[31]") {
+      direction : input;
+      capacitance : 0.0038;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.00574");
+	}
+	fall_constraint(scalar) {
+          values("-2.16543");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.26773");
+	}
+	fall_constraint(scalar) {
+          values("3.41510");
+	}
+      }
+    }
+    pin("sram_ben[30]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99532");
+	}
+	fall_constraint(scalar) {
+          values("-2.15690");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.25776");
+	}
+	fall_constraint(scalar) {
+          values("3.40681");
+	}
+      }
+    }
+    pin("sram_ben[29]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.00079");
+	}
+	fall_constraint(scalar) {
+          values("-2.16060");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.26205");
+	}
+	fall_constraint(scalar) {
+          values("3.40978");
+	}
+      }
+    }
+    pin("sram_ben[28]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.01181");
+	}
+	fall_constraint(scalar) {
+          values("-2.16843");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.27558");
+	}
+	fall_constraint(scalar) {
+          values("3.41913");
+	}
+      }
+    }
+    pin("sram_ben[27]") {
+      direction : input;
+      capacitance : 0.0043;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99737");
+	}
+	fall_constraint(scalar) {
+          values("-2.15829");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.26016");
+	}
+	fall_constraint(scalar) {
+          values("3.40840");
+	}
+      }
+    }
+    pin("sram_ben[26]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99388");
+	}
+	fall_constraint(scalar) {
+          values("-2.15585");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.25581");
+	}
+	fall_constraint(scalar) {
+          values("3.40544");
+	}
+      }
+    }
+    pin("sram_ben[25]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99200");
+	}
+	fall_constraint(scalar) {
+          values("-2.15448");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.25356");
+	}
+	fall_constraint(scalar) {
+          values("3.40385");
+	}
+      }
+    }
+    pin("sram_ben[24]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99239");
+	}
+	fall_constraint(scalar) {
+          values("-2.15480");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.25442");
+	}
+	fall_constraint(scalar) {
+          values("3.40447");
+	}
+      }
+    }
+    pin("sram_ben[23]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.98110");
+	}
+	fall_constraint(scalar) {
+          values("-2.14673");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.24061");
+	}
+	fall_constraint(scalar) {
+          values("3.39489");
+	}
+      }
+    }
+    pin("sram_ben[22]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.97890");
+	}
+	fall_constraint(scalar) {
+          values("-2.14555");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.23987");
+	}
+	fall_constraint(scalar) {
+          values("3.39458");
+	}
+      }
+    }
+    pin("sram_ben[21]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.96555");
+	}
+	fall_constraint(scalar) {
+          values("-2.13617");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.22481");
+	}
+	fall_constraint(scalar) {
+          values("3.38422");
+	}
+      }
+    }
+    pin("sram_ben[20]") {
+      direction : input;
+      capacitance : 0.0043;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.96617");
+	}
+	fall_constraint(scalar) {
+          values("-2.13625");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.22489");
+	}
+	fall_constraint(scalar) {
+          values("3.38405");
+	}
+      }
+    }
+    pin("sram_ben[19]") {
+      direction : input;
+      capacitance : 0.0043;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95368");
+	}
+	fall_constraint(scalar) {
+          values("-2.12741");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.21084");
+	}
+	fall_constraint(scalar) {
+          values("3.37449");
+	}
+      }
+    }
+    pin("sram_ben[18]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95968");
+	}
+	fall_constraint(scalar) {
+          values("-2.13131");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.21713");
+	}
+	fall_constraint(scalar) {
+          values("3.37851");
+	}
+      }
+    }
+    pin("sram_ben[17]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.96819");
+	}
+	fall_constraint(scalar) {
+          values("-2.09423");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.22473");
+	}
+	fall_constraint(scalar) {
+          values("3.34114");
+	}
+      }
+    }
+    pin("sram_ben[16]") {
+      direction : input;
+      capacitance : 0.0039;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.97965");
+	}
+	fall_constraint(scalar) {
+          values("-2.10472");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.23654");
+	}
+	fall_constraint(scalar) {
+          values("3.35183");
+	}
+      }
+    }
+    pin("sram_ben[15]") {
+      direction : input;
+      capacitance : 0.0038;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95955");
+	}
+	fall_constraint(scalar) {
+          values("-2.13284");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.21707");
+	}
+	fall_constraint(scalar) {
+          values("3.38014");
+	}
+      }
+    }
+    pin("sram_ben[14]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95293");
+	}
+	fall_constraint(scalar) {
+          values("-2.12656");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.21160");
+	}
+	fall_constraint(scalar) {
+          values("3.37435");
+	}
+      }
+    }
+    pin("sram_ben[13]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95963");
+	}
+	fall_constraint(scalar) {
+          values("-2.08606");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.21752");
+	}
+	fall_constraint(scalar) {
+          values("3.33360");
+	}
+      }
+    }
+    pin("sram_ben[12]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95657");
+	}
+	fall_constraint(scalar) {
+          values("-2.08378");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.21372");
+	}
+	fall_constraint(scalar) {
+          values("3.33097");
+	}
+      }
+    }
+    pin("sram_ben[11]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.96515");
+	}
+	fall_constraint(scalar) {
+          values("-2.09133");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.22230");
+	}
+	fall_constraint(scalar) {
+          values("3.33851");
+	}
+      }
+    }
+    pin("sram_ben[10]") {
+      direction : input;
+      capacitance : 0.0044;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.94840");
+	}
+	fall_constraint(scalar) {
+          values("-2.07757");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.20355");
+	}
+	fall_constraint(scalar) {
+          values("3.32384");
+	}
+      }
+    }
+    pin("sram_ben[9]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.93963");
+	}
+	fall_constraint(scalar) {
+          values("-2.06966");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.19474");
+	}
+	fall_constraint(scalar) {
+          values("3.31589");
+	}
+      }
+    }
+    pin("sram_ben[8]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.94201");
+	}
+	fall_constraint(scalar) {
+          values("-2.07108");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.19834");
+	}
+	fall_constraint(scalar) {
+          values("3.31791");
+	}
+      }
+    }
+    pin("sram_ben[7]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.93276");
+	}
+	fall_constraint(scalar) {
+          values("-2.06368");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.18723");
+	}
+	fall_constraint(scalar) {
+          values("3.30962");
+	}
+      }
+    }
+    pin("sram_ben[6]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.93868");
+	}
+	fall_constraint(scalar) {
+          values("-2.06925");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.19303");
+	}
+	fall_constraint(scalar) {
+          values("3.31514");
+	}
+      }
+    }
+    pin("sram_ben[5]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.94413");
+	}
+	fall_constraint(scalar) {
+          values("-2.07382");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.19889");
+	}
+	fall_constraint(scalar) {
+          values("3.31989");
+	}
+      }
+    }
+    pin("sram_ben[4]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95328");
+	}
+	fall_constraint(scalar) {
+          values("-2.08198");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.20795");
+	}
+	fall_constraint(scalar) {
+          values("3.32800");
+	}
+      }
+    }
+    pin("sram_ben[3]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.96772");
+	}
+	fall_constraint(scalar) {
+          values("-2.09276");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.22654");
+	}
+	fall_constraint(scalar) {
+          values("3.34069");
+	}
+      }
+    }
+    pin("sram_ben[2]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.96332");
+	}
+	fall_constraint(scalar) {
+          values("-2.09020");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.21943");
+	}
+	fall_constraint(scalar) {
+          values("3.33690");
+	}
+      }
+    }
+    pin("sram_ben[1]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95937");
+	}
+	fall_constraint(scalar) {
+          values("-2.08669");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.21566");
+	}
+	fall_constraint(scalar) {
+          values("3.33348");
+	}
+      }
+    }
+    pin("sram_ben[0]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95736");
+	}
+	fall_constraint(scalar) {
+          values("-2.08505");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.21362");
+	}
+	fall_constraint(scalar) {
+          values("3.33183");
+	}
+      }
+    }
+    }
+    bus("sram_di") {
+      bus_type : sram_di;
+      direction : input;
+      capacitance : 0.0000;
+    pin("sram_di[31]") {
+      direction : input;
+      capacitance : 0.0043;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.00542");
+	}
+	fall_constraint(scalar) {
+          values("-2.15785");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.47412");
+	}
+	fall_constraint(scalar) {
+          values("3.72170");
+	}
+      }
+    }
+    pin("sram_di[30]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99618");
+	}
+	fall_constraint(scalar) {
+          values("-2.15162");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.46147");
+	}
+	fall_constraint(scalar) {
+          values("3.71310");
+	}
+      }
+    }
+    pin("sram_di[29]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99281");
+	}
+	fall_constraint(scalar) {
+          values("-2.14930");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.45811");
+	}
+	fall_constraint(scalar) {
+          values("3.71078");
+	}
+      }
+    }
+    pin("sram_di[28]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99619");
+	}
+	fall_constraint(scalar) {
+          values("-2.15150");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.46308");
+	}
+	fall_constraint(scalar) {
+          values("3.71409");
+	}
+      }
+    }
+    pin("sram_di[27]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99365");
+	}
+	fall_constraint(scalar) {
+          values("-2.14986");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.45923");
+	}
+	fall_constraint(scalar) {
+          values("3.71153");
+	}
+      }
+    }
+    pin("sram_di[26]") {
+      direction : input;
+      capacitance : 0.0043;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.99223");
+	}
+	fall_constraint(scalar) {
+          values("-2.14895");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.45658");
+	}
+	fall_constraint(scalar) {
+          values("3.70980");
+	}
+      }
+    }
+    pin("sram_di[25]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.98052");
+	}
+	fall_constraint(scalar) {
+          values("-2.14079");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.44608");
+	}
+	fall_constraint(scalar) {
+          values("3.70248");
+	}
+      }
+    }
+    pin("sram_di[24]") {
+      direction : input;
+      capacitance : 0.0043;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.97493");
+	}
+	fall_constraint(scalar) {
+          values("-2.13688");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.43851");
+	}
+	fall_constraint(scalar) {
+          values("3.69720");
+	}
+      }
+    }
+    pin("sram_di[23]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.98029");
+	}
+	fall_constraint(scalar) {
+          values("-2.14065");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.44609");
+	}
+	fall_constraint(scalar) {
+          values("3.70250");
+	}
+      }
+    }
+    pin("sram_di[22]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95726");
+	}
+	fall_constraint(scalar) {
+          values("-2.12472");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.41941");
+	}
+	fall_constraint(scalar) {
+          values("3.68417");
+	}
+      }
+    }
+    pin("sram_di[21]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95820");
+	}
+	fall_constraint(scalar) {
+          values("-2.12525");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.42010");
+	}
+	fall_constraint(scalar) {
+          values("3.68459");
+	}
+      }
+    }
+    pin("sram_di[20]") {
+      direction : input;
+      capacitance : 0.0044;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95468");
+	}
+	fall_constraint(scalar) {
+          values("-2.12281");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.41631");
+	}
+	fall_constraint(scalar) {
+          values("3.68204");
+	}
+      }
+    }
+    pin("sram_di[19]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95091");
+	}
+	fall_constraint(scalar) {
+          values("-2.07615");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.41128");
+	}
+	fall_constraint(scalar) {
+          values("3.63469");
+	}
+      }
+    }
+    pin("sram_di[18]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95973");
+	}
+	fall_constraint(scalar) {
+          values("-2.08317");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.42105");
+	}
+	fall_constraint(scalar) {
+          values("3.64208");
+	}
+      }
+    }
+    pin("sram_di[17]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.94855");
+	}
+	fall_constraint(scalar) {
+          values("-2.07349");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.40963");
+	}
+	fall_constraint(scalar) {
+          values("3.63232");
+	}
+      }
+    }
+    pin("sram_di[16]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95201");
+	}
+	fall_constraint(scalar) {
+          values("-2.07720");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.41236");
+	}
+	fall_constraint(scalar) {
+          values("3.63571");
+	}
+      }
+    }
+    pin("sram_di[15]") {
+      direction : input;
+      capacitance : 0.0043;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95766");
+	}
+	fall_constraint(scalar) {
+          values("-2.08118");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.41913");
+	}
+	fall_constraint(scalar) {
+          values("3.64018");
+	}
+      }
+    }
+    pin("sram_di[14]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95009");
+	}
+	fall_constraint(scalar) {
+          values("-2.07508");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.41106");
+	}
+	fall_constraint(scalar) {
+          values("3.63388");
+	}
+      }
+    }
+    pin("sram_di[13]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.94635");
+	}
+	fall_constraint(scalar) {
+          values("-2.07233");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.40669");
+	}
+	fall_constraint(scalar) {
+          values("3.63085");
+	}
+      }
+    }
+    pin("sram_di[12]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95680");
+	}
+	fall_constraint(scalar) {
+          values("-2.08146");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.41677");
+	}
+	fall_constraint(scalar) {
+          values("3.63982");
+	}
+      }
+    }
+    pin("sram_di[11]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.94027");
+	}
+	fall_constraint(scalar) {
+          values("-2.06618");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.40141");
+	}
+	fall_constraint(scalar) {
+          values("3.62504");
+	}
+      }
+    }
+    pin("sram_di[10]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.93200");
+	}
+	fall_constraint(scalar) {
+          values("-2.06057");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.39089");
+	}
+	fall_constraint(scalar) {
+          values("3.61851");
+	}
+      }
+    }
+    pin("sram_di[9]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.92187");
+	}
+	fall_constraint(scalar) {
+          values("-2.05152");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.38067");
+	}
+	fall_constraint(scalar) {
+          values("3.60944");
+	}
+      }
+    }
+    pin("sram_di[8]") {
+      direction : input;
+      capacitance : 0.0042;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.91863");
+	}
+	fall_constraint(scalar) {
+          values("-2.04886");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.37697");
+	}
+	fall_constraint(scalar) {
+          values("3.60657");
+	}
+      }
+    }
+    pin("sram_di[7]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.93214");
+	}
+	fall_constraint(scalar) {
+          values("-2.06093");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.39066");
+	}
+	fall_constraint(scalar) {
+          values("3.61869");
+	}
+      }
+    }
+    pin("sram_di[6]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.93219");
+	}
+	fall_constraint(scalar) {
+          values("-2.06141");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.39030");
+	}
+	fall_constraint(scalar) {
+          values("3.61899");
+	}
+      }
+    }
+    pin("sram_di[5]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.92973");
+	}
+	fall_constraint(scalar) {
+          values("-2.05885");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.38820");
+	}
+	fall_constraint(scalar) {
+          values("3.61658");
+	}
+      }
+    }
+    pin("sram_di[4]") {
+      direction : input;
+      capacitance : 0.0044;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.93217");
+	}
+	fall_constraint(scalar) {
+          values("-2.06075");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.39090");
+	}
+	fall_constraint(scalar) {
+          values("3.61861");
+	}
+      }
+    }
+    pin("sram_di[3]") {
+      direction : input;
+      capacitance : 0.0040;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.93499");
+	}
+	fall_constraint(scalar) {
+          values("-2.06373");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.39349");
+	}
+	fall_constraint(scalar) {
+          values("3.62149");
+	}
+      }
+    }
+    pin("sram_di[2]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.94595");
+	}
+	fall_constraint(scalar) {
+          values("-2.07194");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.40628");
+	}
+	fall_constraint(scalar) {
+          values("3.63047");
+	}
+      }
+    }
+    pin("sram_di[1]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.94786");
+	}
+	fall_constraint(scalar) {
+          values("-2.07413");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.40711");
+	}
+	fall_constraint(scalar) {
+          values("3.63220");
+	}
+      }
+    }
+    pin("sram_di[0]") {
+      direction : input;
+      capacitance : 0.0041;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-1.95473");
+	}
+	fall_constraint(scalar) {
+          values("-2.07989");
+	}
+      }
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("3.41438");
+	}
+	fall_constraint(scalar) {
+          values("3.63813");
+	}
+      }
+    }
+    }
+    bus("sram_do") {
+      bus_type : sram_do;
+      direction : output;
+      capacitance : 0.0000;
+    pin("sram_do[31]") {
+      direction : output;
+      capacitance : 0.0010;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75796,2.76177,2.77709,2.83222,3.05299,4.06252,8.72689");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03157,0.03469,0.04872,0.11182,0.41217,1.82437,8.31681");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.70305,2.70636,2.71887,2.75776,2.87336,3.33844,5.47891");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03106,0.03312,0.04137,0.07293,0.20272,0.83409,3.80033");
+	}
+      }
+    }
+    pin("sram_do[30]") {
+      direction : output;
+      capacitance : 0.0007;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75840,2.76222,2.77753,2.83266,3.05343,4.06301,8.72724");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03157,0.03469,0.04872,0.11182,0.41217,1.82434,8.31678");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.70370,2.70701,2.71952,2.75841,2.87401,3.33909,5.47953");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03106,0.03312,0.04137,0.07293,0.20272,0.83409,3.80032");
+	}
+      }
+    }
+    pin("sram_do[29]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75765,2.76146,2.77678,2.83191,3.05268,4.06224,8.72651");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03157,0.03469,0.04872,0.11182,0.41217,1.82435,8.31678");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.70285,2.70616,2.71867,2.75756,2.87316,3.33824,5.47869");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03106,0.03312,0.04137,0.07293,0.20272,0.83409,3.80032");
+	}
+      }
+    }
+    pin("sram_do[28]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75661,2.76042,2.77574,2.83087,3.05164,4.06116,8.72556");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03157,0.03469,0.04872,0.11182,0.41217,1.82437,8.31681");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.70193,2.70524,2.71776,2.75664,2.87225,3.33732,5.47780");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03106,0.03312,0.04137,0.07293,0.20272,0.83409,3.80033");
+	}
+      }
+    }
+    pin("sram_do[27]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75699,2.76080,2.77612,2.83125,3.05202,4.06155,8.72592");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03157,0.03469,0.04872,0.11182,0.41217,1.82437,8.31681");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.70217,2.70548,2.71800,2.75688,2.87249,3.33756,5.47805");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03312,0.04137,0.07293,0.20272,0.83409,3.80033");
+	}
+      }
+    }
+    pin("sram_do[26]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75632,2.76014,2.77545,2.83058,3.05135,4.06086,8.72530");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03469,0.04872,0.11183,0.41217,1.82438,8.31682");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.70166,2.70496,2.71748,2.75636,2.87197,3.33705,5.47753");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03312,0.04137,0.07293,0.20272,0.83409,3.80033");
+	}
+      }
+    }
+    pin("sram_do[25]") {
+      direction : output;
+      capacitance : 0.0009;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75575,2.75956,2.77488,2.83001,3.05077,4.06023,8.72485");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03469,0.04872,0.11183,0.41217,1.82441,8.31686");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.70097,2.70428,2.71680,2.75568,2.87129,3.33636,5.47689");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    pin("sram_do[24]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75420,2.75801,2.77333,2.82846,3.04921,4.05865,8.72334");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04872,0.11183,0.41217,1.82443,8.31688");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69963,2.70294,2.71546,2.75434,2.86995,3.33502,5.47555");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    pin("sram_do[23]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75532,2.75913,2.77445,2.82958,3.05034,4.05982,8.72436");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03469,0.04872,0.11183,0.41217,1.82440,8.31684");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.70072,2.70403,2.71655,2.75543,2.87104,3.33611,5.47661");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03312,0.04137,0.07293,0.20272,0.83409,3.80034");
+	}
+      }
+    }
+    pin("sram_do[22]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75401,2.75782,2.77314,2.82828,3.04903,4.05846,8.72317");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04872,0.11183,0.41217,1.82443,8.31688");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69942,2.70273,2.71525,2.75413,2.86974,3.33481,5.47535");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80036");
+	}
+      }
+    }
+    pin("sram_do[21]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75251,2.75632,2.77164,2.82677,3.04752,4.05690,8.72179");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82446,8.31692");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69816,2.70147,2.71399,2.75287,2.86848,3.33355,5.47409");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    pin("sram_do[20]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75365,2.75746,2.77278,2.82791,3.04867,4.05809,8.72283");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11183,0.41216,1.82444,8.31689");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69915,2.70246,2.71498,2.75386,2.86947,3.33454,5.47507");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    pin("sram_do[19]") {
+      direction : output;
+      capacitance : 0.0010;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75506,2.75887,2.77419,2.82932,3.05008,4.05952,8.72420");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04872,0.11183,0.41217,1.82442,8.31688");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.70032,2.70362,2.71614,2.75503,2.87063,3.33571,5.47624");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    pin("sram_do[18]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75173,2.75554,2.77086,2.82600,3.04674,4.05610,8.72107");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82448,8.31694");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69738,2.70069,2.71320,2.75209,2.86769,3.33277,5.47333");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80036");
+	}
+      }
+    }
+    pin("sram_do[17]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75411,2.75792,2.77324,2.82837,3.04913,4.05856,8.72328");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11183,0.41216,1.82443,8.31689");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69939,2.70270,2.71521,2.75410,2.86970,3.33478,5.47534");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80036");
+	}
+      }
+    }
+    pin("sram_do[16]") {
+      direction : output;
+      capacitance : 0.0007;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75320,2.75701,2.77233,2.82747,3.04822,4.05762,8.72244");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11183,0.41216,1.82445,8.31691");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69904,2.70235,2.71487,2.75375,2.86936,3.33443,5.47495");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80034");
+	}
+      }
+    }
+    pin("sram_do[15]") {
+      direction : output;
+      capacitance : 0.0013;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75251,2.75632,2.77164,2.82678,3.04753,4.05692,8.72177");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82446,8.31692");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69815,2.70146,2.71397,2.75286,2.86846,3.33354,5.47406");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    pin("sram_do[14]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75324,2.75705,2.77237,2.82751,3.04826,4.05767,8.72244");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11183,0.41216,1.82444,8.31690");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69896,2.70227,2.71478,2.75367,2.86927,3.33435,5.47484");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03312,0.04137,0.07293,0.20272,0.83409,3.80034");
+	}
+      }
+    }
+    pin("sram_do[13]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75196,2.75577,2.77109,2.82623,3.04697,4.05634,8.72128");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82447,8.31694");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69763,2.70094,2.71346,2.75234,2.86795,3.33302,5.47358");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80036");
+	}
+      }
+    }
+    pin("sram_do[12]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75148,2.75529,2.77061,2.82575,3.04649,4.05584,8.72083");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82448,8.31695");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69712,2.70043,2.71295,2.75183,2.86743,3.33251,5.47308");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20273,0.83409,3.80037");
+	}
+      }
+    }
+    pin("sram_do[11]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75371,2.75752,2.77284,2.82797,3.04873,4.05816,8.72287");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11183,0.41217,1.82443,8.31688");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69941,2.70272,2.71523,2.75412,2.86972,3.33480,5.47529");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03312,0.04137,0.07293,0.20272,0.83409,3.80034");
+	}
+      }
+    }
+    pin("sram_do[10]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75105,2.75486,2.77018,2.82532,3.04606,4.05540,8.72043");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03155,0.03468,0.04871,0.11184,0.41216,1.82449,8.31696");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69669,2.70000,2.71252,2.75140,2.86700,3.33208,5.47267");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20273,0.83409,3.80037");
+	}
+      }
+    }
+    pin("sram_do[9]") {
+      direction : output;
+      capacitance : 0.0010;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75277,2.75658,2.77190,2.82704,3.04779,4.05717,8.72205");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82446,8.31692");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69833,2.70164,2.71416,2.75304,2.86865,3.33372,5.47426");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    pin("sram_do[8]") {
+      direction : output;
+      capacitance : 0.0007;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75069,2.75450,2.76982,2.82496,3.04570,4.05500,8.72014");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03155,0.03467,0.04871,0.11184,0.41216,1.82451,8.31698");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69643,2.69974,2.71226,2.75115,2.86675,3.33182,5.47245");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03104,0.03311,0.04137,0.07293,0.20273,0.83409,3.80039");
+	}
+      }
+    }
+    pin("sram_do[7]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75032,2.75412,2.76945,2.82459,3.04532,4.05464,8.71973");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03155,0.03467,0.04871,0.11184,0.41216,1.82450,8.31697");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69597,2.69928,2.71180,2.75069,2.86629,3.33136,5.47198");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03104,0.03311,0.04137,0.07293,0.20273,0.83409,3.80038");
+	}
+      }
+    }
+    pin("sram_do[6]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75036,2.75417,2.76949,2.82463,3.04537,4.05468,8.71979");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03155,0.03467,0.04871,0.11184,0.41216,1.82450,8.31697");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69596,2.69927,2.71179,2.75068,2.86628,3.33135,5.47197");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03104,0.03311,0.04137,0.07293,0.20273,0.83409,3.80038");
+	}
+      }
+    }
+    pin("sram_do[5]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75086,2.75467,2.76999,2.82513,3.04587,4.05520,8.72026");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03155,0.03468,0.04871,0.11184,0.41216,1.82449,8.31696");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69651,2.69982,2.71234,2.75122,2.86682,3.33190,5.47250");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20273,0.83409,3.80038");
+	}
+      }
+    }
+    pin("sram_do[4]") {
+      direction : output;
+      capacitance : 0.0013;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75226,2.75607,2.77139,2.82653,3.04727,4.05666,8.72153");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82446,8.31692");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69792,2.70123,2.71375,2.75263,2.86823,3.33331,5.47384");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    pin("sram_do[3]") {
+      direction : output;
+      capacitance : 0.0010;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75319,2.75700,2.77232,2.82746,3.04820,4.05758,8.72248");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82446,8.31693");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69870,2.70201,2.71453,2.75341,2.86902,3.33409,5.47463");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    pin("sram_do[2]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75178,2.75559,2.77091,2.82605,3.04679,4.05615,8.72110");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82447,8.31694");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69743,2.70074,2.71325,2.75214,2.86774,3.33282,5.47338");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80036");
+	}
+      }
+    }
+    pin("sram_do[1]") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75222,2.75603,2.77135,2.82649,3.04723,4.05661,8.72151");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82447,8.31693");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69791,2.70122,2.71374,2.75262,2.86823,3.33330,5.47384");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80036");
+	}
+      }
+    }
+    pin("sram_do[0]") {
+      direction : output;
+      capacitance : 0.0012;
+      timing() {
+        related_pin : "sram_clk_in";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.75254,2.75635,2.77167,2.82681,3.04755,4.05694,8.72181");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03156,0.03468,0.04871,0.11184,0.41216,1.82446,8.31692");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.69821,2.70152,2.71403,2.75292,2.86852,3.33360,5.47413");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.03105,0.03311,0.04137,0.07293,0.20272,0.83409,3.80035");
+	}
+      }
+    }
+    }
+  }
+
+}
